@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ravishankar P | Application System Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="container hero-grid">
+      <div class="avatar-wrapper">
+        <img
+          src="profile.jpg"
+          alt="Ravishankar P"
+          class="avatar"
+          onerror="this.style.display='none'; document.getElementById('avatar-fallback').style.display='flex';"
+        />
+        <div id="avatar-fallback" class="avatar-fallback" aria-hidden="true">RP</div>
+      </div>
+
+      <div class="hero-content">
+        <span class="eyebrow">Bengaluru &amp; Coimbatore, India</span>
+        <h1>Ravishankar P</h1>
+        <p class="role">Application System Engineer | Middleware &amp; Integration | Production Support</p>
+        <p class="summary">
+          Application System Engineer with 2+ years of experience in Middleware Development, Enterprise Application Integration,
+          Production Support, Workload Automation, and retail/supply-chain technology. Hands-on experience across Oracle SOA Suite,
+          Oracle Integration Cloud (OIC), Oracle Service Bus (OSB), ODI, MFT, WebLogic, Azure APIM, Logic Apps, REST/SOAP APIs,
+          XML/XSLT, BPEL, SQL/PLSQL, Unix/Shell scripting, and Automic Automation (UC4).
+        </p>
+
+        <div class="contact-bar">
+          <a href="tel:+918056430703" class="chip">+91 8056430703</a>
+          <button type="button" id="copy-email-btn" class="chip chip-action" data-email="ravishankarparamasivan@gmail.com">
+            ravishankarparamasivan@gmail.com <span class="badge">Copy</span>
+          </button>
+          <a href="https://www.linkedin.com/in/ravishankarit" target="_blank" rel="noopener noreferrer" class="chip">
+            LinkedIn Profile
+          </a>
+          <button type="button" id="print-btn" class="chip chip-secondary">Print / Save PDF</button>
+          <a href="Ravishankar P_Resume.pdf" target="_blank" rel="noopener noreferrer" class="chip">
+            Download PDF
+          </a>
+        </div>
+      </div>
+    </div>
+
+  </header>
+
+  <nav class="navbar" aria-label="Resume sections">
+    <div class="container nav-links">
+      <a href="#experience">Experience</a>
+      <a href="#skills">Technical Skills</a>
+      <a href="#certifications">Certifications</a>
+      <a href="#education">Education</a>
+    </div>
+  </nav>
+
+  <main class="container main-content">
+    <!-- Experience -->
+    <section id="experience" class="section reveal">
+      <div class="section-header">
+        <h2>Experience</h2>
+        <span class="section-tag">2+ Years</span>
+      </div>
+
+      <article class="card">
+        <div class="card-top">
+          <div>
+            <h3>Application System Engineer</h3>
+            <p class="company">Alshaya Group / Alshaya Outsourcing Company India Pvt. Ltd. &bull; Bengaluru</p>
+          </div>
+          <span class="period">Apr 2024 &ndash; Present</span>
+        </div>
+
+        <div class="metrics-row">
+          <div class="metric">
+            <strong>60%</strong>
+            <span>Reduction in incident resolution time via proactive monitoring &amp; automation</span>
+          </div>
+          <div class="metric">
+            <strong>65%</strong>
+            <span>Improvement in process efficiency across automated workflows</span>
+          </div>
+        </div>
+
+        <ul class="bullet-list">
+          <li>Design, develop, deploy, monitor and support enterprise integrations across retail and supply-chain systems, including Retail Merchandising System (RMS), Order Management System (OMS) and Warehouse Management System (WMS).</li>
+          <li>Develop and support middleware solutions using Oracle SOA Suite, OIC, OSB, ODI, MFT and WebLogic, including service contracts, message flows, adapters, BPEL processes and system integrations.</li>
+          <li>Build and consume REST/SOAP web services and work with XML/XSD/XSLT-based message transformation and service integration patterns.</li>
+          <li>Automate mission-critical batch and business workflows using Automic Automation Engine (UC4), Unix, Shell scripting and workflow automation to improve operational efficiency.</li>
+          <li>Perform production support activities including application monitoring, incident/service-request handling, troubleshooting, root cause analysis, deployment validation and performance investigation.</li>
+          <li>Support cloud-to-cloud and cloud-to-on-premises integrations and API management using Azure APIM, Logic Apps and related integration services.</li>
+          <li>Investigate integration, application and data issues using SQL/PLSQL and database analysis; coordinate with development, QA, infrastructure and support teams for resolution.</li>
+          <li>Support business processes such as order validation, free processing and workflow management across IBM, OMS, CMS and COMS environments.</li>
+          <li>Participate in code reviews, testing, deployment and validation activities while maintaining alignment with enterprise architecture, security and operational standards.</li>
+          <li>Create and maintain SOPs, integration documentation and operational knowledge materials; conduct knowledge-transfer sessions and contribute to continuous improvement initiatives.</li>
+          <li>Develop web interfaces using JavaScript and React.js as part of application development and enhancement activities.</li>
+        </ul>
+      </article>
+    </section>
+
+    <!-- Technical Skills -->
+    <section id="skills" class="section reveal">
+      <div class="section-header">
+        <h2>Technical Skills</h2>
+        <div class="filter-group" role="group" aria-label="Filter skills by category">
+          <button type="button" class="filter-btn active" data-category="all">All</button>
+          <button type="button" class="filter-btn" data-category="middleware">Middleware &amp; Integration</button>
+          <button type="button" class="filter-btn" data-category="cloud-auto">Cloud &amp; Automation</button>
+          <button type="button" class="filter-btn" data-category="dev-db-ops">Dev, DB &amp; Support</button>
+        </div>
+      </div>
+
+      <div id="skills-grid" class="skills-grid"></div>
+    </section>
+
+    <!-- Certifications & Education -->
+    <div class="two-col">
+      <section id="certifications" class="section reveal">
+        <div class="section-header">
+          <h2>Certifications</h2>
+        </div>
+        <div class="card">
+          <ul class="clean-list">
+            <li>
+              <strong>Microsoft Azure Fundamentals</strong>
+              <span>2026</span>
+            </li>
+            <li>
+              <strong>OCI AI Foundations Associate</strong>
+              <span>Oracle University</span>
+            </li>
+            <li>
+              <strong>Automic Automation</strong>
+              <span>Broadcom</span>
+            </li>
+            <li>
+              <strong>MERN Full Stack Development</strong>
+              <span>Elysium Academy</span>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="education" class="section reveal">
+        <div class="section-header">
+          <h2>Education</h2>
+        </div>
+        <div class="card">
+          <h3>Bachelor of Science (B.Sc.) in Information Technology</h3>
+          <p class="company">PSG College of Arts &amp; Science, Coimbatore</p>
+          <span class="period">2020 &ndash; 2023</span>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> Ravishankar P. All rights reserved.</p>
+      <a href="mailto:ravishankarparamasivan@gmail.com">ravishankarparamasivan@gmail.com</a>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
